@@ -9,8 +9,9 @@ import java.util.stream.Stream;
 /**
  * Functional Stream pipelines for Student analytics and numeric streams.
  *
- * Task 1 (Issue #1): Complete Question 1 methods.
- * Task 2 (Issue #2): Complete Question 2 methods.
+ * Task 1 (Issue #1): Student Stream pipelines.
+ * Task 2 (Issue #2): Numeric Stream pipelines.
+ * Task 3 (Issue #3): Student filtering and threshold validation.
  *
  * @author mdixon (adapted for SSD 2026 by Sudan Pudasaini)
  */
@@ -30,7 +31,7 @@ public class StreamAnalytics {
     }
 
     /**
-     * Question 1.3: Returns student names converted to UPPERCASE
+     * Question 1.3: Returns student names converted to uppercase
      * and sorted alphabetically.
      *
      * @param students list of students
